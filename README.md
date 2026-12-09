@@ -1,7 +1,7 @@
 # 🍪 –Tienda Escolar
 
 <p align="center">
-  **Control de productos alimenticios, precios y existencias mediante C#**
+  **Control de productos, precios y existencias mediante C#**
 </p>
 
 ---
