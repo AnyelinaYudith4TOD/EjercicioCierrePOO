@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
@@ -8,64 +8,28 @@ namespace ConsoleApp20
     {
         public int Id_Product { get; }
         private string NomProduct;
+        public string nombreproducto
+        {
+            get { return NomProduct; }
+        }
         private double CostProduct;
         private int CantProduct;
+
+        public int cantidadproducto
+        {
+            get { return CantProduct; }
+        }
+       
 
         public Producto(int ID_Product, string NOMProduct, double COSTProduct, int CANTProduct)
         {
             Id_Product = ID_Product;
-            AsignarNombre(NOMProduct);
-            Precio = COSTProduct;
-            Existencia(CANTProduct);
+            NomProduct = NOMProduct;
+            CostProduct = COSTProduct;
+            CantProduct = CANTProduct;
 
 
         }
-
-        public void AsignarNombre(string nombre)
-        {
-            if (nombre == null || nombre == "")
-            {
-                Console.WriteLine("Amigo ,No puedes dejar el nombre vacio ni nulo");
-            }
-            else if (nombre.Contains(' '))
-            {
-                Console.WriteLine("No puedes ponerle espacios al nombre");
-            }
-            else
-            {
-                NomProduct = nombre;
-            }
-        }
-
-        public double Precio
-        {
-            get { return CostProduct; }
-            set
-            {
-                if (value <= 0)
-                {
-                    Console.WriteLine("El producto no puede costar 0 o menos");
-                }
-                else
-                {
-                    CostProduct = value;
-                }
-            }
-        }
-
-
-        public void Existencia(int cantidad)
-        {
-            if (cantidad < 0)
-            {
-                Console.WriteLine("No puedes ponerle una existencia negativa");
-            }
-            else
-            {
-                CantProduct = cantidad;
-            }
-        }
-
 
         public void vender(int cantidad)
         {
@@ -87,7 +51,7 @@ namespace ConsoleApp20
         {
             if (cantidad <= 0)
             {
-                Console.WriteLine("No se puede anadir una cantidad igual a 0 y mucho menos negativa");
+                Console.WriteLine("Amigo No se puede anadir una cantidad igual a 0 y mucho menos negativa");
             }
             else
             {
